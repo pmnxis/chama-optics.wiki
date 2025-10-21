@@ -3,7 +3,7 @@
 [![dependency status](https://deps.rs/repo/github/pmnxis/chama-optics/status.svg)](https://deps.rs/repo/github/pmnxis/chama-optics)
 [![Build Status](https://github.com/pmnxis/chama-optics/workflows/CI/badge.svg)](https://github.com/pmnxis/chama-optics/actions?workflow=CI)
 
-<p align="center"><img src="assets/mac-icon.png" width="256" height="256"/></p>
+<p align="center"><img src="https://github.com/pmnxis/chama-optics/raw/master/assets/mac-icon.png" width="256" height="256"/></p>
 
 Chama Optics is a program created for mirrorless and DSLR cameras, inspired by the travel VTuber Akai Haato([赤井はあと](https://www.youtube.com/@AkaiHaato)), who loves photography.
 
