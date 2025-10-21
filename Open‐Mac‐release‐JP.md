@@ -18,7 +18,7 @@
 > 
 > Application フォルダから App を実行してください。
 > 
-> ![警告表示](https://github.com/user-attachments/assets/d1e94e37-1d2f-4daf-9c89-7b044e02415f)
+> <img width="372" height="344" alt="Screenshot 2025-10-22 at 2 03 31 AM" src="https://github.com/user-attachments/assets/d1e94e37-1d2f-4daf-9c89-7b044e02415e" />
 > 
 > ```
 > Apple は「Chama Optics」によってユーザーの Mac が損傷を受けたり、ユーザーの個人情報が侵害される可能性がないことを確認できません。
