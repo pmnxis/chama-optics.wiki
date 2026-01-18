@@ -6,7 +6,7 @@
 
 ## 2. DMG파일을 엽니다.
 > 
-> <img width="912" height="612" alt="스크린샷 2025-10-22 2 03 06 AM" src="https://github.com/user-attachments/assets/27534d99-1730-41ae-89d8-05bed94d5e5d" />
+> <img width="912" height="612" alt="스크린샷 2025-10-22 2 03 06 AM" src="https://github.com/user-attachments/assets/7d4fd446-6cbf-4d0f-9ae0-f38f5e2f3eb5" />
 > 
 > 다운로드 받은 DMG파일을 열게되면, 위와 같은 이미지와 함께 `Chama Optics.app` 과 Application 디렉터리 바로가기가 있습니다.
 > 왼쪽에서 오른쪽으로 파일을 드래그 하여 Application 폴더에 복사하도록 합니다.
