@@ -8,7 +8,7 @@
 
 ## 2. Open the DMG file
 > 
-> ![Open DMG](https://github.com/user-attachments/assets/27534d99-1730-41ae-89d8-05bed94d5e5d)
+> ![Open DMG](https://github.com/user-attachments/assets/7d4fd446-6cbf-4d0f-9ae0-f38f5e2f3eb5)
 > 
 > When you open the downloaded DMG file, you will see `Chama Optics.app` and a shortcut to the Application directory as shown above.  
 > Drag from the left to the right to copy it into the Application folder.
